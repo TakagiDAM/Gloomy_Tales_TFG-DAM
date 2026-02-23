@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Sala_Juego_Jugador">
+
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/fondo_juego_gloomy_tales_amp"
+        tools:ignore="ContentDescription" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@android:color/transparent"
+        android:gravity="center_horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/AnfitrionJuegoJugador"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Anfitrión: Nombre Anfitrion"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif-thin"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/JugadorNombreJuego"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tú eres: Nombre Jugador"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif-thin"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/cardContainerJugador"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:background="@drawable/marco_carta_pista"
+            android:padding="16dp" android:gravity="center_horizontal"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/HistoriaCartaJugador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Historia: (Título de la carta)"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-thin"
+                android:textColor="@color/white"
+                android:textAlignment="center"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/PistaCartaJugador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pista de la carta: XXXXX"
+                android:textSize="16sp"
+                android:textStyle="italic"
+                android:fontFamily="sans-serif-thin"
+                android:textColor="@color/white"
+                android:textAlignment="center"/>
+        </LinearLayout>
+        <TextView
+            android:id="@+id/textViewEstadoJuegoJugador"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Esperando tu turno..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-thin"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTextPregunta"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:hint="Escribe tu pregunta aquí..."
+            android:inputType="textMultiLine"
+            android:lines="3"
+            android:maxLines="5"
+            android:gravity="top|start"
+            android:padding="25dp"
+            android:background="@drawable/marco_area"
+            android:layout_marginBottom="8dp"
+            android:enabled="false"
+            android:fontFamily="sans-serif-thin"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"/>
+
+        <ImageButton
+            android:id="@+id/ButtonPregunta"
+            android:layout_width="172dp"
+            android:layout_height="35dp"
+            android:text="Enviar Pregunta"
+            android:enabled="false"
+            android:background="@null"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/btn_enviar_pregunta"
+            tools:ignore="ContentDescription"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageButton
+            android:id="@+id/ButtonResolver"
+            android:layout_width="172dp"
+            android:layout_height="35dp"
+            android:text="Resolver Partida"
+            android:background="@null"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/btn_resolver"
+            tools:ignore="ContentDescription"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Historial de Preguntas y Respuestas:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:fontFamily="sans-serif-thin"
+            android:textColor="@color/white"
+            android:layout_gravity="start"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="@drawable/marco_area"
+            android:padding="8dp">
+
+            <LinearLayout
+                android:id="@+id/PreguntasRespuestas"
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:padding="30dp"
+                android:orientation="vertical" />
+        </ScrollView>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

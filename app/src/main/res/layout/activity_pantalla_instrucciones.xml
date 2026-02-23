@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Pantalla_Instrucciones">
+
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/fondo_gloomytales_inicio"
+        tools:ignore="ContentDescription" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineHorizontalTopButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.29" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineHorizontalBottomButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.42" />
+
+
+    <TextView
+        android:id="@+id/txtIntrucciones"
+        android:layout_width="250dp"
+        android:layout_height="66dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:background="@drawable/marco_instr"
+        android:fontFamily="sans-serif-thin"
+        android:gravity="center"
+        android:padding="16dp"
+        android:shadowColor="@android:color/black"
+        android:shadowDx="9"
+        android:shadowDy="9"
+        android:shadowRadius="5"
+        android:text="INSTRUCCIONES"
+        android:textColor="@android:color/white"
+        android:textSize="27sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guidelineHorizontalTopButton" />
+
+    <LinearLayout
+        android:layout_width="342dp"
+        android:layout_height="360dp"
+        android:background="@drawable/marco_area"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guidelineHorizontalBottomButton">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="18dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <TextView
+            android:id="@+id/editTextTextMultiLine"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="sans-serif-thin"
+            android:layout_marginBottom="15dp"
+            android:padding="20dp"
+            android:text="Elegir al anfitrión:
+
+El anfitrión elige una carta y crea la sala, los jugadores se unen a esa sala y comienza el juego.
+
+Luego el anfitrión lee en secreto la solución completa en el reverso.
+
+Los demás jugadores intentan resolver el misterio haciendo preguntas de sí/no:
+
+Ejemplo: “¿Estaba lloviendo?”, “¿Tenía un arma?”, “¿Murió en el acto?”
+
+El anfitrión solo puede responder: Sí o No.
+
+En algunos casos puede dar una leve pista si los jugadores están muy perdidos, pero sin revelar demasiado.
+
+El juego continúa hasta que los jugadores logren reconstruir la historia o se rindan."
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+            android:textSize="27sp" />
+    </ScrollView>
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

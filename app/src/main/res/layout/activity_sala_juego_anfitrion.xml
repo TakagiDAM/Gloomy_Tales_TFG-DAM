@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Sala_Juego_Anfitrion">
+
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/fondo_juego_gloomy_tales_amp"
+        tools:ignore="ContentDescription" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/transparent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textViewNombreAnfitrionJuego"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:fontFamily="sans-serif-thin"
+            android:layout_marginTop="30dp"
+            android:text="Anfitrión: Nombre Anfitrión"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/textViewTituloCarta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:fontFamily="sans-serif-thin"
+            android:gravity="center"
+            android:text="Título de la Carta"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <RelativeLayout
+            android:id="@+id/cardContainer"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginBottom="16dp"
+            android:padding="8dp">
+
+            <ImageView
+                android:id="@+id/imageCartaFront"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/marco_carta_pista"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/textViewPistaCartaAnfitrion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:fontFamily="sans-serif-thin"
+                android:padding="18dp"
+                android:text="Pista de la carta: \n(Ejemplo de pista descriptiva de la historia)"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="italic" />
+
+            <LinearLayout
+                android:id="@+id/layoutCartaBack"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/marco_carta_historia"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <ScrollView
+                    android:id="@+id/scrollViewHistoriaCartaAnfitrion"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingLeft="25dp"
+                    android:paddingTop="60dp"
+                    android:paddingRight="25dp"
+                    android:paddingBottom="20dp">
+
+                    <TextView
+                        android:id="@+id/textViewHistoriaCartaBack"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-thin"
+                        android:padding="12dp"
+                        android:text="Historia de la Carta: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+                        android:textColor="@color/white"
+                        android:textSize="16sp" />
+                </ScrollView>
+            </LinearLayout>
+        </RelativeLayout>
+
+        <ImageButton
+            android:id="@+id/buttonFlipCard"
+            android:layout_width="172dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp"
+            android:background="@null"
+            android:scaleType="fitXY"
+            android:text="Ver Historia"
+            app:srcCompat="@drawable/btn_ver_historia"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:background="@drawable/marco_area"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="sans-serif-thin"
+                android:padding="18dp"
+                android:text="Preguntas Recibidas:"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewPreguntasRecibidas"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="18dp"
+                android:layout_marginBottom="20dp"
+                android:scrollbars="vertical" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_botones_respuesta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/buttonResponderSi"
+                android:layout_width="150dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="8dp"
+                android:visibility="gone"
+                android:background="@null"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/btn_si"
+                tools:ignore="ContentDescription" />
+
+            <ImageButton
+                android:id="@+id/buttonResponderNo"
+                android:layout_width="150dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="8dp"
+                android:background="@null"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                app:srcCompat="@drawable/btn_no"
+                tools:ignore="ContentDescription" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/buttonFinalizarPartidaAnfitrion"
+            android:layout_width="172dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@null"
+            android:scaleType="fitXY"
+            android:text="Finalizar Partida"
+            app:srcCompat="@drawable/btn_finalizar_partida"
+            tools:ignore="ContentDescription" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

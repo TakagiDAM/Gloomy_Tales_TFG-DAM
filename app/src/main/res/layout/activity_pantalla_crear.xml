@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Pantalla_Crear">
+
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/fondo_gloomytales_inicio"
+        tools:ignore="ContentDescription" />
+
+    <ImageButton
+        android:id="@+id/btnCrear"
+        android:layout_width="172dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="20dp"
+        android:background="@null"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@+id/logoApp"
+        app:layout_constraintEnd_toEndOf="@+id/logoApp"
+        app:layout_constraintStart_toStartOf="@+id/logoApp"
+        app:layout_constraintTop_toBottomOf="@+id/textViewPistaCarta"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/btn_crear_sala"
+        tools:ignore="ContentDescription" />
+
+    <EditText
+        android:id="@+id/etUsuario"
+        android:layout_width="250dp"
+        android:layout_height="65dp"
+        android:background="@drawable/marco_instr"
+        android:fontFamily="sans-serif-thin"
+        android:hint="Inserta un nombre"
+        android:inputType="text"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/logoApp"
+        app:layout_constraintEnd_toEndOf="@+id/logoApp"
+        app:layout_constraintStart_toStartOf="@id/logoApp"
+        app:layout_constraintTop_toBottomOf="@id/guidelineHorizontalTopButton"
+        app:layout_constraintVertical_bias="0.019" />
+
+    <Spinner
+        android:id="@+id/spinnerCartas"
+        android:layout_width="250dp"
+        android:layout_height="65dp"
+        android:background="@drawable/marco_instr"
+        app:layout_constraintBottom_toBottomOf="@+id/logoApp"
+        app:layout_constraintEnd_toEndOf="@+id/logoApp"
+        app:layout_constraintStart_toStartOf="@id/logoApp"
+        app:layout_constraintTop_toBottomOf="@id/etUsuario"
+        app:layout_constraintVertical_bias="0.056" />
+
+
+
+    <ImageView
+        android:id="@+id/imageCarta"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/logoApp"
+        app:layout_constraintEnd_toEndOf="@+id/logoApp"
+        app:layout_constraintStart_toStartOf="@id/logoApp"
+        app:layout_constraintTop_toBottomOf="@id/spinnerCartas"
+        app:layout_constraintVertical_bias="0.115" />
+
+    <TextView
+        android:id="@+id/textViewPistaCarta"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif-thin"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:visibility="visible"
+        android:text="Ejemplo de pista descriptiva de la historia"
+        app:layout_constraintBottom_toBottomOf="@+id/logoApp"
+        app:layout_constraintEnd_toEndOf="@+id/logoApp"
+        app:layout_constraintStart_toStartOf="@id/logoApp"
+        app:layout_constraintTop_toBottomOf="@id/imageCarta"
+        app:layout_constraintVertical_bias="0.063" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineHorizontalTopButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.28" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineHorizontalBottomButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.4" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
